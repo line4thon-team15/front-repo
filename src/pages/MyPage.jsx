@@ -153,7 +153,7 @@ const MyPage = ({ API_BASE_URL }) => {
                 <Styled.ReviewService key={service.id}>
                   <Styled.ThumbnailPic>
                     <img
-                      src={service.thumbnail_image ? `${API_BASE_URL}${service.thumbnail_image}` : defaultThumbnail}
+                      src={service.thumbnail_image ? `${API_BASE_URL}${encodeURI(service.thumbnail_image)}` : defaultThumbnail}
                       alt={`${service.service_name} thumbnail`}
                       style={{ width: "100%", height: "100%" }}
                     />

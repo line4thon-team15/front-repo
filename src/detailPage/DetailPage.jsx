@@ -272,7 +272,7 @@ useEffect(() => {
             <Styled.TotalStar>{serviceData.score_average}</Styled.TotalStar>
             <Styled.Visit>
               {serviceData?.site_url ? (
-                <Styled.VisitServiceButton href={serviceData.site_url} target="_blank" rel="noopener noreferrer">
+                <Styled.VisitServiceButton href={encodeURI(serviceData.site_url)} target="_blank" rel="noopener noreferrer">
                   <img src={URLvisitBtn} alt="VisitURLbtn" style={{ height: "100%", borderRadius: "10px" }} />
                 </Styled.VisitServiceButton>
               ) : (
